@@ -19,13 +19,13 @@ window.BRIDESMAIDS = {
   vivian: { name: "Vivian", photo: "assets/photos/vivian.jpeg", caption: "A favourite memory with Kyenret", message: "You've been such a special part of my life. Will you make this moment even more special by being my bridesmaid?" },
   nenrit: { name: "Nenrit", photo: "assets/photos/nenrit.jpg", caption: "A favourite memory with Kyenret", message: "I want my favourite people close as I step into this new chapter. I hope you'll say yes!" },
   tong: { name: "Tong", photo: "assets/photos/tong.jpg", caption: "A favourite memory with Kyenret", message: "The memories, the laughter, the gist... I need all of that beside me on my wedding journey. Be my bridesmaid?" },
-  nanlop: { name: "Nanlop", photo: "assets/photos/nanlop.jpg", caption: "A favourite memory with Kyenret", message: "This day wouldn't feel complete without you. Come make beautiful memories with me!" },
+  nanlop: { name: "Nanlop", photo: "assets/photos/nanlop.jpeg", caption: "A favourite memory with Kyenret", message: "This day wouldn't feel complete without you. Come make beautiful memories with me!" },
   favor: { name: "Favor", photo: "assets/photos/favor.jpg", caption: "A favourite memory with Kyenret", message: "I have a special place for you in my heart, and I would love to have you by my side on my big day." },
   chinplang: { name: "Chinplang", photo: "assets/photos/chin.jpeg", caption: "A favourite memory with Kyenret", message: "I am getting married, and of course I need my girls! Will you be one of my bridesmaids?" },
   leyit: { name: "Leyit", photo: "assets/photos/leyit.jpg", caption: "A favourite memory with Kyenret", message: "You've been part of my journey. I'd love for you to be part of this beautiful chapter too." },
   retyit: { name: "Retyit", photo: "assets/photos/retyit.jpeg", caption: "A favourite memory with Kyenret", message: "A little wedding, a lot of love, and my favourite people around me. Will you be my bridesmaid?" },
   nenman: { name: "Nenman", photo: "assets/photos/nenman.jpeg", caption: "A favourite memory with Kyenret", message: "I can't say 'I do' without having my girls close. I hope you'll stand with me!" },
-  celine: { name: "Celine", photo: "assets/photos/celine.jpg", caption: "A favourite memory with Kyenret", message: "I have my man, but I still need my sister. Let's make this wedding journey one to remember!" },
+  celine: { name: "Celine", photo: "assets/photos/celine.jpeg", caption: "A favourite memory with Kyenret", message: "I have my man, but I still need my sister. Let's make this wedding journey one to remember!" },
   rinsat: { name: "Rinsat", photo: "assets/photos/rinsat.jpeg", caption: "A favourite memory with Kyenret", message: "I have my man, but I still need my sister. Let's make this wedding journey one to remember!" },
   kaykay: { name: "Kaykay", photo: "assets/photos/kaykay.jpeg", caption: "A favourite memory with Kyenret", message: "I have my man, but I still need my sister. Let's make this wedding journey one to remember!" }
 };
