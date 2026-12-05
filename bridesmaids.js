@@ -6,7 +6,7 @@ window.WEDDING_SETTINGS = {
   brideName: "Kyenret",
   weddingDate: "2027-04-03T00:00:00", // 3 April 2027
   whatsappGroupLink: "https://chat.whatsapp.com/FclF02S1wHFBrFOffvJxQz?s=cl&p=a&iam=2",
-  musicFile: "assets/music/kyenmusic.mpeg" // Add a permitted audio file path; YouTube Music URL is not a direct audio file.
+  musicFile: "assets/music/music.mp3" // Add a permitted audio file path; YouTube Music URL is not a direct audio file.
 };
 
 window.BRIDESMAIDS = {
