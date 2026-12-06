@@ -18,7 +18,7 @@ window.BRIDESMAIDS = {
   mimi: { name: "Mimi", photo: "assets/photos/mimi.jpg", caption: "A favourite memory with Kyenret", message: "I can't imagine celebrating this new chapter without your love, laughter and beautiful energy." },
   vivian: { name: "Vivian", photo: "assets/photos/vivian.jpeg", caption: "A favourite memory with Kyenret", message: "You've been such a special part of my life. Will you make this moment even more special by being my bridesmaid?" },
   nenrit: { name: "Nenrit", photo: "assets/photos/nenrit.jpeg", caption: "A favourite memory with Kyenret", message: "I want my favourite people close as I step into this new chapter. I hope you'll say yes!" },
-  tong: { name: "Tong", photo: "assets/photos/tong.jpg", caption: "A favourite memory with Kyenret", message: "The memories, the laughter, the gist... I need all of that beside me on my wedding journey. Be my bridesmaid?" },
+  tong: { name: "Tong", photo: "assets/photos/tong.jpeg", caption: "A favourite memory with Kyenret", message: "The memories, the laughter, the gist... I need all of that beside me on my wedding journey. Be my bridesmaid?" },
   nanlop: { name: "Nanlop", photo: "assets/photos/nanlop.jpeg", caption: "A favourite memory with Kyenret", message: "This day wouldn't feel complete without you. Come make beautiful memories with me!" },
   favor: { name: "Favor", photo: "assets/photos/favor.jpg", caption: "A favourite memory with Kyenret", message: "I have a special place for you in my heart, and I would love to have you by my side on my big day." },
   chinplang: { name: "Chinplang", photo: "assets/photos/chin.jpeg", caption: "A favourite memory with Kyenret", message: "I am getting married, and of course I need my girls! Will you be one of my bridesmaids?" },
