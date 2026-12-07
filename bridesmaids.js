@@ -11,6 +11,7 @@ window.WEDDING_SETTINGS = {
 
 window.BRIDESMAIDS = {
   peret: { name: "Peret", photo: "assets/photos/peret.jpeg", caption: "A favourite memory with Kyenret", message: "You've been part of my story, and I can't imagine this beautiful chapter without you. Will you stand by me?" },
+  ret: { name: "Ret", photo: "assets/photos/rett.jpeg", caption: "A favourite memory with Kyenret", message: "You've been part of my story, and I can't imagine this beautiful chapter without you. Will you stand by me as my bridal assistant?" },
   posco: { name: "Posco", photo: "assets/photos/posco.jpeg", caption: "A favourite memory with Kyenret", message: "Some moments are even sweeter when shared with your girls. I want you right beside me for this one." },
   zummy: { name: "Zummy", photo: "assets/photos/zummy.jpeg", caption: "A favourite memory with Kyenret", message: "From our memories so far to the ones we're yet to make, I want you beside me on my big day." },
   steph: { name: "Steph", photo: "assets/photos/steph.jpeg", caption: "A favourite memory with Kyenret", message: "I have my man, but I still need my sister. You know I couldn't do this without you!" },
